@@ -1,0 +1,23 @@
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local editor / IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Build / publish output (generated on deploy)
+publish/
+_book/
+_site/
+*.pdf
+
+# Quarto / mdBook local caches
+.quarto/
+/.luarc.json
+
+# Env and secrets
+.env
+.env.*
