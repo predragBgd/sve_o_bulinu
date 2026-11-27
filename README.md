@@ -6,17 +6,29 @@ Knjiga o čvoru bulin (bowline) namenjena penjačima svih nivoa i stilova.
 
 - Tekstovi u **Markdown** (`.md`)
 - Verzije i backup preko **Git + GitHub**
-- Jedan fajl po poglavlju (kada krenemo u pisanje)
+- Jedan fajl po poglavlju u `poglavlja/`
 - Kasnije opciono: Quarto ili mdBook za PDF / HTML
+
+## Struktura
+
+```text
+sve_o_bulinu/
+  README.md
+  PLAN.md
+  sadrzaj.md
+  stil.md
+  poglavlja/          # fajlovi se dodaju po poglavlju tokom rada
+```
 
 ## Fajlovi projekta
 
-| Fajl | Uloga |
-|------|--------|
+| Fajl / folder | Uloga |
+|---------------|--------|
 | [`sadrzaj.md`](sadrzaj.md) | Mapa knjige — poglavlja i celine |
 | [`PLAN.md`](PLAN.md) | Radni plan, odluke, otvorena pitanja, status |
-| `poglavlja/` | Tekstovi poglavlja (biće dodato) |
+| [`stil.md`](stil.md) | Ton, terminologija, konvencije pisanja |
+| [`poglavlja/`](poglavlja/) | Tekstovi poglavlja (jedan `.md` po poglavlju, kad krenemo) |
 
 ## Status
 
-Sadržaj i plan su u izradi. Pisanje poglavlja još nije počelo.
+Struktura i sadržaj u izradi. Napisana poglavlja: 1–3. Sledeće po mapi: 4 Varijante → 5 Penjanje → 6 Sistemi…
